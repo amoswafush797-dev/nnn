@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">B5G</string>
+    <string name="accessibility_service_label">B5G USSD Reader</string>
+    <string name="accessibility_service_description">Reads carrier USSD popups (such as *144# airtime balance and USSD bundle menus) and assists with automated USSD signature teaching.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "B5G-Connect",
+  "description": "B5G-Connect Host App - M-PESA SMS Scanner & Hotspot Command Forwarder",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
